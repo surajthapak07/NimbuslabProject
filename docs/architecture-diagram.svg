@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1120" height="620" fill="url(#bg)"/>
+
+  <!-- Header bar -->
+  <rect x="0" y="0" width="1120" height="78" fill="url(#hdr)"/>
+  <text x="36" y="36" fill="#ffffff" font-size="22" font-weight="700">NimbusLab — Mini IaaS Console · Cloud Architecture</text>
+  <text x="36" y="59" fill="#93c5fd" font-size="13">Cloud Hackathon 2026 (25VA302) · Problem 1 · Zero-Cost Public Cloud Stack · Stateless Backend</text>
+  <rect x="896" y="22" width="188" height="34" rx="17" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1"/>
+  <text x="990" y="44" fill="#ffffff" font-size="12" font-weight="600" text-anchor="middle">Public Cloud · ₹0 Free Tier</text>
+
+  <!-- Column 1: Users -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="160" width="175" height="250" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="36" y="160" width="175" height="40" rx="14" fill="#f1f5f9"/>
+    <rect x="36" y="186" width="175" height="14" fill="#f1f5f9"/>
+    <text x="123" y="186" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">Users &amp; Tenants</text>
+
+    <rect x="52" y="218" width="143" height="50" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="123" y="239" fill="#1d4ed8" font-size="12" font-weight="700" text-anchor="middle">Cluster Admin</text>
+    <text x="123" y="256" fill="#475569" font-size="10.5" text-anchor="middle">All hosts · Migrate · Policy</text>
+
+    <rect x="52" y="280" width="143" height="50" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <text x="123" y="301" fill="#047857" font-size="12" font-weight="700" text-anchor="middle">Isolated Tenants</text>
+    <text x="123" y="318" fill="#475569" font-size="10.5" text-anchor="middle">Own VMs &amp; Invoice only</text>
+
+    <rect x="52" y="342" width="143" height="50" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="123" y="363" fill="#b45309" font-size="12" font-weight="700" text-anchor="middle">Evaluators</text>
+    <text x="123" y="380" fill="#475569" font-size="10.5" text-anchor="middle">Browser + GET /health</text>
+  </g>
+
+  <!-- Column 2: Vercel Frontend -->
+  <g filter="url(#shadow)">
+    <rect x="266" y="160" width="210" height="250" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+    <rect x="266" y="160" width="210" height="44" rx="14" fill="#2563eb"/>
+    <rect x="266" y="186" width="210" height="18" fill="#2563eb"/>
+    <text x="371" y="186" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">Vercel Hobby (CDN / PaaS)</text>
+
+    <text x="371" y="226" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">React + Vite Console UI</text>
+    <text x="284" y="252" fill="#334155" font-size="11.5">• Host Capacity Dashboard</text>
+    <text x="284" y="272" fill="#334155" font-size="11.5">• VM Lifecycle &amp; Live Migration</text>
+    <text x="284" y="292" fill="#334155" font-size="11.5">• Event-Log Billing &amp; CSV</text>
+    <text x="284" y="312" fill="#334155" font-size="11.5">• Consolidation &amp; Heatmap</text>
+    <text x="284" y="332" fill="#334155" font-size="11.5">• Auto-Scaling Simulator</text>
+    <text x="284" y="352" fill="#334155" font-size="11.5">• AI Plain-English VM Sizer</text>
+
+    <rect x="284" y="368" width="174" height="28" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="371" y="386" fill="#1d4ed8" font-size="10.5" font-weight="600" text-anchor="middle">Env: VITE_API_URL (no secrets)</text>
+  </g>
+
+  <!-- Column 3: Render Backend -->
+  <g filter="url(#shadow)">
+    <rect x="534" y="122" width="275" height="332" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="534" y="122" width="275" height="44" rx="14" fill="#0f172a"/>
+    <rect x="534" y="148" width="275" height="18" fill="#0f172a"/>
+    <text x="671" y="148" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">Render Free Web Service (PaaS)</text>
+
+    <text x="671" y="186" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">Node.js + Express REST API (Stateless)</text>
+
+    <rect x="550" y="200" width="116" height="46" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="608" y="219" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">Auth &amp; RBAC</text>
+    <text x="608" y="235" fill="#475569" font-size="10" text-anchor="middle">JWT + bcrypt</text>
+
+    <rect x="676" y="200" width="117" height="46" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="734" y="219" fill="#1d4ed8" font-size="11" font-weight="700" text-anchor="middle">Scheduler</text>
+    <text x="734" y="235" fill="#475569" font-size="10" text-anchor="middle">Best-Fit / First-Fit</text>
+
+    <rect x="550" y="256" width="116" height="46" rx="7" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <text x="608" y="275" fill="#047857" font-size="11" font-weight="700" text-anchor="middle">Billing Engine</text>
+    <text x="608" y="291" fill="#475569" font-size="10" text-anchor="middle">Event Intervals Only</text>
+
+    <rect x="676" y="256" width="117" height="46" rx="7" fill="#eef2ff" stroke="#c7d2fe"/>
+    <text x="734" y="275" fill="#4338ca" font-size="11" font-weight="700" text-anchor="middle">Consolidation</text>
+    <text x="734" y="291" fill="#475569" font-size="10" text-anchor="middle">FFD + Energy Saved</text>
+
+    <rect x="550" y="312" width="116" height="46" rx="7" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="608" y="331" fill="#b45309" font-size="11" font-weight="700" text-anchor="middle">Auto-Scaler</text>
+    <text x="608" y="347" fill="#475569" font-size="10" text-anchor="middle">Avg CPU Rules</text>
+
+    <rect x="676" y="312" width="117" height="46" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="734" y="331" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">GET /health</text>
+    <text x="734" y="347" fill="#475569" font-size="10" text-anchor="middle">roll_no, commit</text>
+
+    <rect x="550" y="372" width="243" height="32" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+    <text x="671" y="392" fill="#991b1b" font-size="10.8" font-weight="600" text-anchor="middle">Single Config: src/config/systemParams.js</text>
+
+    <text x="671" y="428" fill="#475569" font-size="10.5" text-anchor="middle">pg_advisory_xact_lock prevents double-booking</text>
+    <text x="671" y="443" fill="#475569" font-size="10.5" text-anchor="middle">Env Vars: DATABASE_URL, JWT_SECRET, ROLL_NO, HF_TOKEN</text>
+  </g>
+
+  <!-- Column 4 Top: Neon / Supabase Postgres -->
+  <g filter="url(#shadow)">
+    <rect x="866" y="122" width="218" height="205" rx="14" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+    <rect x="866" y="122" width="218" height="42" rx="14" fill="#0d9488"/>
+    <rect x="866" y="146" width="218" height="18" fill="#0d9488"/>
+    <text x="975" y="148" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Neon / Supabase Postgres</text>
+    <text x="975" y="182" fill="#0f766e" font-size="10.5" font-weight="700" text-anchor="middle">Managed DBaaS (PaaS) · Free Tier</text>
+
+    <text x="884" y="206" fill="#334155" font-size="11.5">• hosts (4 servers, 1.5x overcommit)</text>
+    <text x="884" y="225" fill="#334155" font-size="11.5">• tenants &amp; users (bcrypt hashes)</text>
+    <text x="884" y="244" fill="#334155" font-size="11.5">• vms (running/stopped/terminated)</text>
+    <text x="884" y="263" fill="#334155" font-size="11.5">• vm_events (append-only billing log)</text>
+    <text x="884" y="282" fill="#334155" font-size="11.5">• host_metrics (heatmap snapshots)</text>
+    <text x="884" y="301" fill="#334155" font-size="11.5">• autoscale_groups &amp; cluster_settings</text>
+  </g>
+
+  <!-- Column 4 Bottom: Optional Hugging Face -->
+  <g filter="url(#shadow)">
+    <rect x="866" y="352" width="218" height="102" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.6" stroke-dasharray="6 4"/>
+    <text x="975" y="382" fill="#4338ca" font-size="12.5" font-weight="700" text-anchor="middle">Hugging Face Inference API</text>
+    <text x="975" y="400" fill="#6366f1" font-size="10.5" font-weight="600" text-anchor="middle">Optional AI Bonus · Card-Free SaaS</text>
+    <text x="975" y="422" fill="#475569" font-size="10.5" text-anchor="middle">Plain-English → VM spec &amp; image</text>
+    <text x="975" y="438" fill="#64748b" font-size="10" text-anchor="middle">(Heuristic fallback if HF_TOKEN unset)</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="211" y1="285" x2="262" y2="285" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowBlue)"/>
+  <text x="236" y="274" fill="#1d4ed8" font-size="10" font-weight="600" text-anchor="middle">HTTPS</text>
+
+  <line x1="476" y1="285" x2="530" y2="285" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowBlue)"/>
+  <text x="503" y="274" fill="#1d4ed8" font-size="10" font-weight="600" text-anchor="middle">REST + JWT</text>
+
+  <line x1="809" y1="230" x2="862" y2="230" stroke="#0d9488" stroke-width="2.4" marker-end="url(#arrowTeal)"/>
+  <text x="835" y="219" fill="#0f766e" font-size="10" font-weight="600" text-anchor="middle">TLS SQL</text>
+
+  <line x1="809" y1="402" x2="862" y2="402" stroke="#4f46e5" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowIndigo)"/>
+  <text x="835" y="391" fill="#4338ca" font-size="9.5" font-weight="600" text-anchor="middle">Optional</text>
+
+  <!-- Bottom Strip: Source Control & Simulated Cluster Parameters -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="486" width="1048" height="96" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <rect x="54" y="502" width="320" height="64" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="214" y="525" fill="#0f172a" font-size="12" font-weight="700" text-anchor="middle">GitHub Public Repo (Source / CI-CD)</text>
+    <text x="214" y="544" fill="#475569" font-size="11" text-anchor="middle">Auto-deploys Vercel (frontend/) &amp; Render (backend/)</text>
+    <text x="214" y="559" fill="#64748b" font-size="10.2" text-anchor="middle">Commit SHA surfaced on GET /health · Zero secrets committed</text>
+
+    <rect x="394" y="502" width="360" height="64" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="574" y="525" fill="#1e3a8a" font-size="12" font-weight="700" text-anchor="middle">Simulated Physical Cluster (Page 1 Parameters)</text>
+    <text x="574" y="544" fill="#334155" font-size="11" text-anchor="middle">4 Hosts × (16 cores × 1.5 = 24 vCPU, 32 GB RAM strict)</text>
+    <text x="574" y="559" fill="#1d4ed8" font-size="10.5" font-weight="600" text-anchor="middle">Total Pool: 96 vCPU · 128 GB RAM · ₹3/vCPU-hr · ₹0.50/GB-hr</text>
+
+    <rect x="774" y="502" width="292" height="64" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <text x="920" y="525" fill="#065f46" font-size="12" font-weight="700" text-anchor="middle">Deployment Model &amp; Persistence</text>
+    <text x="920" y="544" fill="#334155" font-size="11" text-anchor="middle">Public Cloud · Fully Stateless Compute</text>
+    <text x="920" y="559" fill="#047857" font-size="10.5" text-anchor="middle">100% survives container restarts &amp; redeploys</text>
+  </g>
+</svg>
